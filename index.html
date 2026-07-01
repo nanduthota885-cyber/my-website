@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nandu Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#111;color:#fff;scroll-behavior:smooth}
+nav{position:fixed;top:0;width:100%;background:#1b1b1b;padding:15px;display:flex;justify-content:center;gap:25px}
+nav a{color:#fff;text-decoration:none}
+section{min-height:100vh;padding:90px 20px;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#home{background:linear-gradient(135deg,#2193b0,#6dd5ed)}
+#about,#projects{background:#222}
+#skills,#contact{background:#333}
+.card{max-width:800px;background:#fff;color:#111;padding:25px;border-radius:12px}
+button{padding:12px 20px;border:none;border-radius:8px;background:#2196f3;color:#fff;cursor:pointer}
+footer{text-align:center;padding:20px;background:#000}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+<h1 style="font-size:56px">Welcome, Nandu!</h1>
+<p style="font-size:24px">Engineering Student & Future Web Developer</p>
+<br><button onclick="document.getElementById('about').scrollIntoView()">Explore</button>
+</section>
+
+<section id="about">
+<div class="card">
+<h2>About Me</h2>
+<p>Hello! I'm Nandu. I'm learning HTML, CSS and JavaScript using VS Code. This website is contained in a single HTML file.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>C Programming</li>
+<li>Python (Learning)</li>
+</ul>
+</section>
+
+<section id="projects">
+<div class="card">
+<h2>Projects</h2>
+<p>• Personal Portfolio</p>
+<p>• College Projects</p>
+<p>• Design Thinking Projects</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: your-email@example.com</p>
+<br>
+<button onclick="alert('Thank you for visiting my website!')">Say Hello</button>
+</section>
+
+<footer>© 2026 Nandu Portfolio</footer>
+</body>
+</html>
